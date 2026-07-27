@@ -1,0 +1,73 @@
+Student_ID,Programming,DSA,Database,Web_Development,Cloud_Computing,AI_ML,Communication,Teamwork,Problem_Solving,Internship,Certification,CGPA,Employability_Status
+S001,95,75,70,93,68,65,79,78,77,Yes,2,8.98,Employable
+S002,76,72,72,76,67,74,91,74,91,Yes,5,8.24,Employable
+S003,93,80,70,75,82,71,82,82,78,Yes,4,8,Employable
+S004,87,75,81,81,79,66,73,88,91,Yes,5,7.96,Employable
+S005,84,92,89,81,78,64,74,75,95,Yes,4,9.77,Employable
+S006,82,75,82,78,74,78,83,79,85,Yes,4,9.2,Employable
+S007,95,74,89,90,65,75,79,79,88,Yes,3,9.17,Employable
+S008,76,79,71,80,72,66,74,80,92,No,4,8.23,Employable
+S009,90,84,90,84,64,66,76,81,91,Yes,5,9.6,Employable
+S010,87,83,77,74,76,73,74,75,77,Yes,3,9.38,Employable
+S011,88,91,72,82,72,77,86,90,82,No,2,9.16,Employable
+S012,78,93,87,78,84,78,82,77,83,Yes,5,7.81,Employable
+S013,83,88,75,86,89,61,92,83,94,Yes,3,8.11,Employable
+S014,80,89,86,70,79,68,87,74,77,No,4,8.28,Employable
+S015,82,90,72,72,83,73,74,91,78,Yes,5,9.69,Employable
+S016,80,80,86,89,73,88,78,91,80,Yes,5,9.79,Employable
+S017,95,83,84,86,74,61,79,81,76,Yes,3,8.98,Employable
+S018,75,74,92,90,61,65,74,75,84,Yes,3,8.36,Employable
+S019,90,78,87,74,83,87,90,92,89,Yes,5,9.41,Employable
+S020,81,75,73,91,73,69,85,87,88,No,2,9.15,Employable
+S021,95,75,71,82,83,68,75,81,80,Yes,5,8.08,Employable
+S022,80,80,84,77,87,87,74,88,91,Yes,2,9.74,Employable
+S023,82,77,83,85,75,64,84,75,79,Yes,5,8.33,Employable
+S024,89,81,83,92,90,81,89,89,78,Yes,3,9.74,Employable
+S025,93,89,71,93,70,59,73,92,89,Yes,3,7.91,Employable
+S026,91,74,75,72,79,60,79,86,77,No,3,8.96,Employable
+S027,76,91,72,83,81,76,90,90,84,No,3,9.14,Employable
+S028,85,79,78,82,64,79,92,83,88,Yes,2,7.82,Employable
+S029,94,90,73,72,77,64,88,82,78,No,2,9.56,Employable
+S030,86,81,75,84,86,75,81,93,94,Yes,4,9.66,Employable
+S031,78,76,78,73,88,61,89,78,82,Yes,3,9.24,Employable
+S032,81,93,90,78,76,73,80,75,76,Yes,4,7.89,Employable
+S033,85,76,90,78,65,81,86,91,87,Yes,2,7.95,Employable
+S034,79,89,71,81,78,75,76,87,78,Yes,4,9.6,Employable
+S035,76,83,76,91,67,79,75,85,91,No,5,9.75,Employable
+S036,79,79,75,75,88,71,72,79,84,Yes,5,9.4,Employable
+S037,82,80,75,92,63,70,73,89,81,Yes,5,8.5,Employable
+S038,82,79,70,91,66,70,82,82,76,No,4,8.5,Employable
+S039,91,84,91,87,70,88,72,77,82,Yes,4,7.88,Employable
+S040,94,85,81,93,85,68,85,93,90,Yes,3,8.31,Employable
+S041,88,72,86,87,81,81,78,85,87,Yes,4,9.05,Employable
+S042,78,81,86,79,81,71,82,86,83,Yes,3,8.64,Employable
+S043,87,93,75,89,78,67,84,91,74,Yes,3,8.66,Employable
+S044,93,91,90,80,74,72,86,80,90,Yes,3,9.12,Employable
+S045,54,61,66,61,35,45,64,62,70,Yes,0,6.08,Needs Improvement
+S046,60,64,72,44,59,56,75,73,51,No,1,6.88,Needs Improvement
+S047,52,49,65,40,36,57,62,60,70,No,2,6.83,Needs Improvement
+S048,62,52,74,47,59,38,69,76,61,No,2,6.57,Needs Improvement
+S049,69,73,59,72,57,65,69,60,68,No,1,6.46,Needs Improvement
+S050,52,71,65,57,63,61,75,62,53,No,2,6.51,Needs Improvement
+S051,53,55,55,45,38,39,62,67,67,Yes,0,6.11,Needs Improvement
+S052,58,55,62,69,56,33,61,68,57,No,2,7.69,Needs Improvement
+S053,45,72,73,64,60,30,66,64,69,No,1,6.96,Needs Improvement
+S054,68,62,70,54,61,44,63,68,60,Yes,1,7.2,Needs Improvement
+S055,70,57,68,50,59,38,74,72,45,No,2,7.01,Needs Improvement
+S056,45,47,65,67,38,59,60,56,53,No,0,6.81,Needs Improvement
+S057,55,69,73,64,47,56,63,57,60,Yes,2,6.09,Needs Improvement
+S058,56,52,65,44,32,31,62,61,71,Yes,0,6.43,Needs Improvement
+S059,60,66,48,53,59,46,66,60,64,No,2,7.29,Needs Improvement
+S060,69,71,50,59,36,31,64,73,66,No,1,6.71,Needs Improvement
+S061,67,51,47,55,36,49,74,58,70,No,0,6.62,Needs Improvement
+S062,58,66,56,44,62,51,55,68,71,No,1,7.72,Needs Improvement
+S063,65,73,71,69,39,57,60,71,65,No,2,7.39,Needs Improvement
+S064,59,58,71,57,50,45,57,63,73,No,1,7.02,Needs Improvement
+S065,66,57,55,41,61,50,60,70,51,No,1,6.61,Needs Improvement
+S066,73,64,67,57,65,30,71,61,47,Yes,1,6.87,Needs Improvement
+S067,69,52,67,70,61,58,55,57,54,Yes,2,6.44,Needs Improvement
+S068,66,63,56,70,65,63,66,68,68,No,1,7.26,Needs Improvement
+S069,53,54,53,54,37,42,65,58,68,No,2,6.33,Needs Improvement
+S070,51,68,60,57,67,63,74,64,48,No,1,6.41,Needs Improvement
+S071,50,54,45,48,47,32,56,72,54,No,0,7.14,Needs Improvement
+S072,69,60,48,40,66,48,70,70,59,No,0,6.45,Needs Improvement
